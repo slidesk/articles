@@ -1,6 +1,6 @@
 # Treat your slides like code: Git, reviews and publishing
 
-*SliDesk series, part 4 of 6. Previous: [one talk, many languages](03-one-talk-many-languages.en.md). Next: [on stage](05-on-stage.en.md).*
+*SliDesk series, part 4 of 6. Previous: [one talk, many languages](03-one-talk-many-languages.md). Next: [on stage](05-on-stage.md).*
 
 `talk_v3_final_REALLY_final.pptx`: we have all met this file. Yet we know how to manage versions, review as a team and publish automatically. We do it every day with code.
 
@@ -77,4 +77,4 @@ themes = ["https://github.com/my-team/my-theme.git#v1.2.0"]
 
 The published site contains the speaker view, and therefore **your notes**. They do not show on the slides, but anyone can read them with a little digging. Put nothing confidential in them if the talk is online, or share the PDF instead, which leaves the notes out by default.
 
-The talk is written, reviewed and published. All that is left is to give it: [on stage with SliDesk](05-on-stage.en.md).
+The talk is written, reviewed and published. All that is left is to give it: [on stage with SliDesk](05-on-stage.md).

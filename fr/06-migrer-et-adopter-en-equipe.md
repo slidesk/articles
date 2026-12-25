@@ -82,3 +82,5 @@ Quelque chose vous bloque, ou vous manque ? Ouvrez une [issue](https://github.co
 ---
 
 Toute la série : [1. Pourquoi SliDesk](01-pourquoi-slidesk.md) · [2. Premier talk](02-premier-talk.md) · [3. Plusieurs langues](03-un-talk-plusieurs-langues.md) · [4. Git et CI](04-git-et-ci.md) · [5. Sur scène](05-sur-scene.md) · 6. Migrer et adopter en équipe
+
+Pour aller plus loin : [créer un thème](creer-un-theme.md) · [écrire un plugin](ecrire-un-plugin.md) · [préparer un talk avec un assistant IA](ecrire-avec-une-ia.md)

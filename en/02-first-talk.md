@@ -1,6 +1,6 @@
 # Your first talk with SliDesk
 
-*SliDesk series, part 2 of 6. Previous: [why SliDesk](01-why-slidesk.en.md). Next: [one talk, many languages](03-one-talk-many-languages.en.md).*
+*SliDesk series, part 2 of 6. Previous: [why SliDesk](01-why-slidesk.md). Next: [one talk, many languages](03-one-talk-many-languages.md).*
 
 By the end of this article, you will have a talk running locally, with highlighted code, a column layout, a theme in your colours and a PDF to send around.
 
@@ -41,7 +41,7 @@ Leave the command running, edit a file and save: the browser updates.
 
 Almost everything is ordinary Markdown. Three rules to remember:
 
-- `#` sets the title of the talk, without creating a slide;
+- `#` sets the title of the talk, shown on the first slide;
 - `##` starts a new slide;
 - text between `/*` and `*/` is kept for the speaker view.
 
@@ -130,4 +130,4 @@ The export uses a Chromium browser already on your machine (Chrome, Edge, Braveâ
 
 Plan for flaky Wi-Fi. The highlighting plugin installed by default loads its library from the web, and a generated theme may do the same with its fonts. For the fonts, `slidesk design â€¦ --local` downloads them into the theme. Either way, rehearse once with the Wi-Fi off and keep a PDF at hand.
 
-Next: [giving the same talk in several languages](03-one-talk-many-languages.en.md), without duplicating a single slide.
+Next: [giving the same talk in several languages](03-one-talk-many-languages.md), without duplicating a single slide.

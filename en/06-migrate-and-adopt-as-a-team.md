@@ -1,6 +1,6 @@
 # Moving to SliDesk: bring your decks, and your team
 
-*SliDesk series, part 6 of 6. Previous: [on stage](05-on-stage.en.md).*
+*SliDesk series, part 6 of 6. Previous: [on stage](05-on-stage.md).*
 
 Changing presentation tools is rarely about features. It is about the thirty decks you already have, the brand guidelines, and the colleagues who never asked for any of this. Let's take these obstacles one at a time.
 
@@ -81,4 +81,6 @@ Is something blocking you, or missing? Open an [issue](https://github.com/slides
 
 ---
 
-The whole series: [1. Why SliDesk](01-why-slidesk.en.md) · [2. First talk](02-first-talk.en.md) · [3. Many languages](03-one-talk-many-languages.en.md) · [4. Git and CI](04-git-and-ci.en.md) · [5. On stage](05-on-stage.en.md) · 6. Migrate and adopt as a team
+The whole series: [1. Why SliDesk](01-why-slidesk.md) · [2. First talk](02-first-talk.md) · [3. Many languages](03-one-talk-many-languages.md) · [4. Git and CI](04-git-and-ci.md) · [5. On stage](05-on-stage.md) · 6. Migrate and adopt as a team
+
+Going further: [create a theme](create-a-theme.md) · [write a plugin](write-a-plugin.md) · [prepare a talk with an AI assistant](write-with-ai.md)

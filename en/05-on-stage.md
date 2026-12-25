@@ -1,6 +1,6 @@
 # On stage with SliDesk: speaker view, timers and a connected audience
 
-*SliDesk series, part 5 of 6. Previous: [Git and CI](04-git-and-ci.en.md). Next: [migrate and adopt as a team](06-migrate-and-adopt-as-a-team.en.md).*
+*SliDesk series, part 5 of 6. Previous: [Git and CI](04-git-and-ci.md). Next: [migrate and adopt as a team](06-migrate-and-adopt-as-a-team.md).*
 
 You judge a slide tool on the day, in front of a room, with five minutes and ten slides to go. Here is what SliDesk offers at that point.
 
@@ -91,4 +91,4 @@ Your slides as text, in a terminal. Is it essential? No. Does it go down well at
 2. Test the speaker view on your phone, on the venue's network.
 3. Have a PDF on a USB stick: `slidesk export my-talk`.
 
-Last part: [bring over your existing decks and get your team on board](06-migrate-and-adopt-as-a-team.en.md).
+Last part: [bring over your existing decks and get your team on board](06-migrate-and-adopt-as-a-team.md).

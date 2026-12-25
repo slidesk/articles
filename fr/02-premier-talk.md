@@ -41,7 +41,7 @@ Laissez la commande tourner, modifiez un fichier et sauvegardez : le navigateur 
 
 Presque tout est du Markdown ordinaire. Trois règles à retenir :
 
-- `#` donne le titre du talk, sans créer de slide ;
+- `#` donne le titre du talk, affiché sur la première slide ;
 - `##` commence une nouvelle slide ;
 - le texte entre `/*` et `*/` est réservé à la vue speaker.
 

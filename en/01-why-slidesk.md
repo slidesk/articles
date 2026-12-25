@@ -1,6 +1,6 @@
 # SliDesk: write your slides in Markdown, without a front-end project
 
-*SliDesk series, part 1 of 6. Next: [your first talk](02-first-talk.en.md).*
+*SliDesk series, part 1 of 6. Next: [your first talk](02-first-talk.md).*
 
 You give a talk in Lille, in French, then you are invited to give it again in Berlin, in English. You duplicate the deck. Three weeks later you fix a screenshot in one version, forget the other, and find out on stage.
 
@@ -30,13 +30,13 @@ The presentation is served at `http://localhost:1337` and reloads every time you
 
 ## What SliDesk gives you
 
-**One source for several languages.** Slides hold variables, the words live in `en.lang.json` and `fr.lang.json`, and an option picks the language. You write the layout once. ([Part 3](03-one-talk-many-languages.en.md))
+**One source for several languages.** Slides hold variables, the words live in `en.lang.json` and `fr.lang.json`, and an option picks the language. You write the layout once. ([Part 3](03-one-talk-many-languages.md))
 
-**A talk split into files.** `!include(slides)` assembles a whole folder, subfolders included, in alphabetical order. To move a chapter, rename a file. ([Part 4](04-git-and-ci.en.md))
+**A talk split into files.** `!include(slides)` assembles a whole folder, subfolders included, in alphabetical order. To move a chapter, rename a file. ([Part 4](04-git-and-ci.md))
 
-**An audience that follows on their phones.** While you present, the room opens the address of the talk and sees your slides change, with links to click and code to copy. ([Part 5](05-on-stage.en.md))
+**An audience that follows on their phones.** While you present, the room opens the address of the talk and sees your slides change, with links to click and code to copy. ([Part 5](05-on-stage.md))
 
-**A way in and a way out.** SliDesk imports PowerPoint, Google Slides, Slidev and reveal.js. It exports to PDF, PPTX, PNG and a static site. ([Part 6](06-migrate-and-adopt-as-a-team.en.md))
+**A way in and a way out.** SliDesk imports PowerPoint, Google Slides, Slidev and reveal.js. It exports to PDF, PPTX, PNG and a static site. ([Part 6](06-migrate-and-adopt-as-a-team.md))
 
 ## What about Marp or Slidev?
 
@@ -63,7 +63,7 @@ SliDesk is not for everyone: if you compose slides with a mouse, down to the pix
 
 The [playground](https://slidesk.link/playground) runs SliDesk in your browser: edit the Markdown, watch the slides change. To see a finished result, open the [demo](https://slidesk.github.io/slidesk/demo/).
 
-In the next part, we install SliDesk and build a first talk: [your first talk with SliDesk](02-first-talk.en.md).
+In the next part, we install SliDesk and build a first talk: [your first talk with SliDesk](02-first-talk.md).
 
 ---
 

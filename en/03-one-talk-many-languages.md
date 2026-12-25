@@ -1,6 +1,6 @@
 # One talk, many languages, a single source
 
-*SliDesk series, part 3 of 6. Previous: [your first talk](02-first-talk.en.md). Next: [Git and CI](04-git-and-ci.en.md).*
+*SliDesk series, part 3 of 6. Previous: [your first talk](02-first-talk.md). Next: [Git and CI](04-git-and-ci.md).*
 
 To give a talk in two languages, the usual answer is to copy the folder: `talk-fr/` and `talk-en/`. From then on, every typo, every screenshot and every change of order has to be applied twice. In practice, the two versions end up drifting apart.
 
@@ -88,7 +88,7 @@ slidesk export -l fr my-talk -o talk-fr.pdf
 
 A layout fix ends up in both files, since they come from the same slides.
 
-Next step: handing this work to a machine, with [Git and CI](04-git-and-ci.en.md).
+Next step: handing this work to a machine, with [Git and CI](04-git-and-ci.md).
 
 ---
 
