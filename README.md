@@ -22,3 +22,7 @@ Articles about [SliDesk](https://github.com/slidesk/slidesk), the open-source to
 | [Préparer un talk avec un assistant IA](fr/ecrire-avec-une-ia.md) | [Prepare a talk with an AI assistant](en/write-with-ai.md) | [Preparar una charla con un asistente de IA](es/escribir-con-ia.md) | [Einen Talk mit einem KI-Assistenten vorbereiten](de/mit-ki-schreiben.md) |
 
 Found a mistake? Open an issue or a pull request, in any of these languages.
+
+## License
+
+The articles are published under the [CC BY 4.0](LICENSE) license: you may share and adapt them, as long as you credit SliDesk, link to the license and say what you changed.
